@@ -18,5 +18,5 @@ function newFeatureAddB(){
 }
 
 function newFeatureAddB1(){
-    console.log("This is new feature b-1")
+    console.log("This is new feature b->1")
 }
