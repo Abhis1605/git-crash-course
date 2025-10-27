@@ -13,3 +13,10 @@ function newFeatureAdd(){
     console.log('This is a new feature')
     console.log("This is a new feat a")
 }
+function newFeatureAddB(){
+    console.log("This is new feature b added ")
+}
+
+function newFeatureAddB1(){
+    console.log("This is new feature b-1")
+}
